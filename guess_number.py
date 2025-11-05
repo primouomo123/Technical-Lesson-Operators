@@ -13,4 +13,4 @@ if guess == value:
 elif guess < value:
 	print(f"Your guess was too low, the actual number was {value}")
 else: # Use an else statement here
-	print(f"Your guess was too high, the actual number was {value}") 
+	print(f"Your guess was too high, the actual number was {value}")
